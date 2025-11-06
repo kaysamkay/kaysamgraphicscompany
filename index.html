@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Kaysam Graphics | Professional Graphic Designer</title>
+  <link rel="stylesheet" href="style.css"> 
+</head>
+<section id="services" class="fade-in">
+<h1>Kaysam Graphics</h1>
+  <h1>DESIGN | PRINT | BRAND</h1>
+  <p>We offer a wide range of professional graphic design services to help your brand stand out beautifully.</p>
+  <div class="service-container">
+    <div class="service-card">
+      <img src="images/logo2.jpg" alt="Logo Design" width="200">
+      <h3>Logo Design</h3>
+      <p>Clean, creative, and memorable logos that define your brand identity.</p>
+    </div>
+
+    <div class="service-card">
+      <img src="images/open.jpg" alt="Poster Design" width="200">
+      <h3>Poster & Flyer Design</h3>
+      <p>Attractive posters and flyers that make your events and products stand out.</p>
+    </div>
+
+    <div class="service-card">
+      <img src="images/idea.jpg" alt="Social Media Design" width="200">
+      <h3>Social Media Graphics</h3>
+      <p>Eye-catching content for Instagram, Facebook, and other platforms.</p>
+    </div>
+  </div>
+</section>
+<section id="portfolio" class="fade-in">
+  <h2>My Portfolio</h2>
+  <h1>Kaysam Graphics</h1>
+  <h1>DESIGN | PRINT | BRAND</h1> 
+  <p>Here are some of my recent graphic design projects. Each piece reflects creativity, color balance, and purpose.</p>
+  <div class="portfolio-gallery">
+    <div class="portfolio-item">
+      <img src="images/doan.jpg" alt="Brand Logo Design">
+      <h3>Logo Design</h3>
+    </div>
+    <div class="portfolio-item">
+      <img src="images/printed.jpg" alt="Event Flyer Design">
+      <h3>Event Flyer</h3>
+    </div>
+    <div class="portfolio-item">
+      <img src="images/branding-01.jpg" alt="Branding">
+      <h3>Branding</h3>
+    </div>
+    <div class="portfolio-item">
+      <img src="images/wedding.jpg" alt="weddng cards Design">
+      <h3>Wedding Cards Design</h3>
+    </div>
+        <div class="portfolio-item">
+      <img src="images/business cards.jpg" alt="weddng cards Design">
+      <h3>Business cards</h3>
+    </div>
+        </div>
+        <div class="portfolio-item">
+      <img src="images/printing.jpg" alt="weddng cards Design">
+      <h3>Printing</h3>
+    </div>
+  </div>
+  <!-- Image Preview Modal -->
+<div id="imageModal" class="modal">
+  <span class="close" onclick="closeModal()">&times;</span>
+  <img class="modal-content" id="modalImage">
+  <div id="caption"></div>
+</div>
+<script>
+  const modal = document.getElementById("imageModal");
+  const modalImg = document.getElementById("modalImage");
+  const captionText = document.getElementById("caption");
+
+  // When an image in the portfolio is clicked
+  document.querySelectorAll(".portfolio-item img").forEach(img => {
+    img.addEventListener("click", () => {
+      modal.style.display = "block";
+      modalImg.src = img.src;
+      captionText.innerHTML = img.alt;
+    });
+  });
+
+  // Function to close the modal
+  function closeModal() {
+    modal.style.display = "none";
+  }
+</script>
+
+</section>
+<footer>
+  <h2>Connect With Us</h2>
+  <p>Follow me and see more of my work:</p>
+   
+  <a href="https://wa.me/254740922369" target="_blank">
+    <img src="https://cdn-icons-png.flaticon.com/512/733/733585.png" alt="WhatsApp" width="40">
+  </a>
+</footer>
+
+<body>
+  <header>
+    <h1>Kaysam Graphics</h1>
+    <p class="tagline">Professional Graphic Designer | Creative Visuals that Speak</p>
+  </header>
+
+  <section>
+    <h2>About Us</h2>
+    <p>This <strong>Kaysam Graphics Company</strong>, a firm which creates eye-catching posters, logos, and digital art. 
+    Our goal is to bring ideas to life through creative design and visual storytelling.</p>
+  </section>
+
+<section>
+  <h2>What we do/offfer</h2>
+  <p>Here are some of our graphic design projects:</p>
+
+  <img src="images/dcp poster.jpg" alt="Campaign poster" width="250">
+  <img src="images/flyer.jpg" alt="flyer Design" width="250">
+  <img src="images/covor.jpg" alt="covor Design" width="250">
+</section>
+
+<section id="contact"class="fade-in">
+  <h2>Contact Me</h2>
+
+  <form action="https://formspree.io/f/xanlrbar" method="POST">
+
+    <input type="text" name="name" placeholder="Your Name" required>
+
+    <input type="email" name="email" placeholder="Your Email" required>
+
+    <textarea name="message" placeholder="Write your message..." required></textarea>
+
+    <button type="submit">Send Message</button>
+  </form>
+
+</section>
+  <script>
+    function contactUs() {
+      alert("Email me at: kaysamgraphics@gmail.com");
+    }
+  </script>
+  <script>
+  const observer = new IntersectionObserver(entries => {
+    entries.forEach(entry => {
+      if (entry.isIntersecting) {
+        entry.target.classList.add("visible");
+      }
+    });
+  });
+
+  document.querySelectorAll(".fade-in").forEach(section => {
+    observer.observe(section);
+  });
+</script>
+<script>
+  const form = document.querySelector("form");
+  form.addEventListener("submit", () => {
+    alert("✅ Your message has been sent successfully!");
+  });
+</script>
+</body>
+</html>
